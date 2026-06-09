@@ -19,7 +19,7 @@ AS
 $$
 import snowflake.snowpark.functions as F
 from snowflake.snowpark import Session
-import logging
+import logging 
 from snowflake import telemetry
 import uuid
 

@@ -33,7 +33,7 @@ CREATE OR REPLACE ALERT order_data_quality_alert
       AND ORDER_TS > DATEADD(hour, -6, CURRENT_TIMESTAMP());
         
       -- Call stored procedure for notification
-      -- CALL notify_data_quality_team();
+      CALL notify_data_quality_team();
     END;
 
 -- Check alert status
